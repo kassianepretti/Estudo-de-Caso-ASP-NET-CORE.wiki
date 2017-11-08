@@ -2,7 +2,7 @@
 O Entity Framework Core foi lançado para o desenvolvimento de aplicações  que utilizam o framework .NET Core. Para quem não conhece o EF é um conjunto de tecnologias no ADO.NET que permite que as tabelas do banco de dados sejam manipuladas como entidades, desta forma o desenvolvedor trabalha com um alto nível e abstraindo a interação  com o banco de dados. 
 
 O EF Core trouxe algumas novidades com adição de novos recursos e mudanças na implementação no mapeamento do código para o banco de dados, **Code First**. Ainda foram identificados alguns recursos que eram menos usados e que foram retirados da versão  Core. Já outros importantes, como **Lazy Loading** (carregamento de dados por demanda) ainda não foram adicionados. Como o EF Core ainda não está estável essa e outras funcionalidades podem ser inseridas em novas atualizações de versão. 
-Abaixo estão listadas algumas mudanças importantes presentes na versão 2.0:
+Segue algumas mudanças importantes presentes na versão 2.0:
 1. Code First
 * O comando **Enable-Migration** foi removido. Não é necessário executar o comando para criação da estrutura de pastas do **Migration**. Podemos executar o comando **Add-Migration** _<nome_arquivo>_ que a estrutura será criada caso não exista; 
 
