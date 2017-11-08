@@ -26,7 +26,7 @@ Abaixo estão listadas algumas mudanças importantes presentes na versão 2.0:
 3. Filtros 
 * **Model-level query filters** está disponível na versõa EF Core 2.0. Poderá ser criado um filtro com uma expressão **LINQ** que será adicionado em todas as consultas realizadas a uma determinada tabela. O filtro deverá ser definido na entidade raiz da hierarquia no método **OnModelCreating**; 
 
-* **EF.Function** disponível na versão EF Core 2.0, contêm funções prontas para serem utilizadas em consultas. Um dos métodos contidos é o **Like **que funciona como o comando sql sendo possível inserir os caractes '%' e '_'. 
+* **EF.Function** disponível na versão EF Core 2.0, contêm funções prontas para serem utilizadas em consultas. Um dos métodos contidos é o **Like** que funciona como o comando sql sendo possível inserir os caractes '%' e '_'. 
 
 Referências: 
 * [Visão geral do Entity Framework](https://msdn.microsoft.com/pt-br/library/bb399567(v=vs.110).aspx) 
